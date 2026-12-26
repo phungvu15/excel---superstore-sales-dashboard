@@ -1,11 +1,11 @@
 # Retail Sales & Profit Dashboard
 
-[Excel] [superstore.xlsx](https://github.com/user-attachments/files/36855778/superstore.xlsx)
+ [superstore.xlsx](https://github.com/user-attachments/files/36855778/superstore.xlsx)
 
 
 **Interactive Excel dashboard showing where a retailer makes and loses money, and how discounts hurt profit.**
 
-![Dashboard]<img width="1446" height="660" alt="dashboard 2" src="https://github.com/user-attachments/assets/171ff10f-439c-4f97-9e00-bb4f8a84b205" />
+<img width="1446" height="660" alt="dashboard 2" src="https://github.com/user-attachments/assets/171ff10f-439c-4f97-9e00-bb4f8a84b205" />
 
 
 ## Business problem
