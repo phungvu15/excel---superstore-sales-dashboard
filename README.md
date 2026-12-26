@@ -1,10 +1,12 @@
 # Retail Sales & Profit Dashboard
 
-![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+[Excel] [superstore.xlsx](https://github.com/user-attachments/files/36855778/superstore.xlsx)
+
 
 **Interactive Excel dashboard showing where a retailer makes and loses money, and how discounts hurt profit.**
 
-![Dashboard](images/dashboard.png)
+![Dashboard]<img width="1446" height="660" alt="dashboard 2" src="https://github.com/user-attachments/assets/171ff10f-439c-4f97-9e00-bb4f8a84b205" />
+
 
 ## Business problem
 Regional sales manager at an office-supplies retailer: sales keep growing but profit isn’t keeping up. Leadership wants to know which products and regions lose money and whether discounting is to blame.
@@ -57,7 +59,8 @@ excel-superstore-sales-dashboard/
 
 ## How to use
 1. Download the dataset from the link above (or use the files in `data/`).
-2. Open `excel/superstore_dashboard.xlsx` and use the Region and Year slicers on the Dashboard sheet.
+2. Open [superstore.xlsx](https://github.com/user-attachments/files/36855794/superstore.xlsx)
+ and use the Region and Year slicers on the Dashboard sheet.
 
 ## Author
-Phung Vu · [LinkedIn](https://www.linkedin.com/in/Phung Vu) · chloevu1553@icloud.com
+Phung Vu · [LinkedIn](https://www.linkedin.com/in/PhungVu) · chloevu1553@icloud.com
